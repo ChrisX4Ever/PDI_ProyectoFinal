@@ -1,0 +1,21 @@
+# Entornos y cache de Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Datasets masivos y archivos comprimidos
+ds2_dense.tar.gz
+data/ds2_dense/
+data/yolo_omr_clean/
+data/yolo_omr_raw/
+data/features_1d_2d/
+*.zip
+*.tar.gz
+*.npy
+
+# Pesos intermedios y borradores locales
+**/last.pt
+* - copia.py
+commands.txt
+549452_1_*.pdf

@@ -1,0 +1,13 @@
+path: G:/UdeC/2026 - Semestre 2/Procesamiento Digital De Imágenes/proyecto_omr/data/yolo_omr_clean
+train: train/images
+val: val/images
+test: test/images
+
+names:
+  0: notehead_black
+  1: notehead_half
+  2: clef_g
+  3: clef_f
+  4: rest_quarter
+  5: rest_8th
+  6: rest_whole
