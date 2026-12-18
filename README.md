@@ -12,6 +12,6 @@ Sistema hibrido de reconocimiento optico de partituras musicales simples que int
 - Puedes probar la interfaz directamente con las partituras de ejemplo incluidas (lg-*.png).
 
 ## Reentrenamiento desde cero (opcional)
-1. Descargar ds2_dense.tar.gz desde Zenodo (record 4012193) y extraerlo en data/ds2_dense/.
+1. Descargar ds2_dense.tar.gz desde Zenodo (https://zenodo.org/records/4012193, record 4012193) y extraerlo en data/ds2_dense/.
 2. Ejecutar python prepare_ds2.py para generar las particiones 70/20/10, los recortes YOLO y los arreglos 1D/2D.
 3. Ejecutar python detector_yolo.py y python eval_item14.py para entrenar y evaluar los experimentos comparativos.
